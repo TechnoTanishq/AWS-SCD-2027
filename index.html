@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AWS Student Community Day 2027 • Cloud City</title>
+    <meta
+      name="description"
+      content="Explore Cloud City, the interactive world of AWS Student Community Day 2027 with AWS Student Builder Group, PICT Pune. Find passes, speakers and event updates."
+    />
+    <meta name="theme-color" content="#050b18" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AWS Student Community Day 2027 • Cloud City" />
+    <meta property="og:image" content="/art/share.webp" />
+    <meta
+      property="og:description"
+      content="Explore four floating districts with the PICT Pune student builder community."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AWS Student Community Day 2027 • Cloud City" />
+    <meta name="twitter:image" content="/art/share.webp" />
+    <link rel="icon" href="/mark.svg" />
+    <link
+      rel="preload"
+      href="/art/sky.webp"
+      as="image"
+      media="(orientation:landscape)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      href="/art/mobile.webp"
+      as="image"
+      media="(orientation:portrait)"
+      fetchpriority="high"
+    />
+    <style>
+      body {
+        margin: 0;
+        color: white;
+        background: #050b18;
+      }
+      #boot {
+        height: 100svh;
+        display: grid;
+        place-content: center;
+        font: 700 2rem sans-serif;
+        background: center/cover url(/art/sky.webp);
+      }
+      @media (orientation: portrait) {
+        #boot {
+          background-image: url(/art/mobile.webp);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot">AWS Student Community Day 2027<noscript>Enable JavaScript for the interactive city.</noscript></div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
